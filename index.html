@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AA Restaurant - Kuliner Indonesia Autentik dengan sentuhan modern.">
+    <title>AA Restaurant - Kuliner Indonesia Autentik</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="80">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="bg-danger rounded-circle p-2 me-3">
+                    <i class="bi bi-egg-fried text-warning fs-4"></i>
+                </div>
+                <div>
+                    <h5 class="mb-0 fw-bold">AA RESTAURANT</h5>
+                    <small class="text-warning">Kuliner Indonesia</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reservation">Reservasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-spacer"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-75 py-5">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="hero-content-wrapper pe-lg-5">
+                        <h1 class="display-4 fw-bold mb-3">
+                            <span class="text-danger">AA</span> Restaurant
+                        </h1>
+                        <p class="lead text-danger fw-semibold mb-4">
+                            Kuliner Indonesia Autentik dengan Sentuhan Modern
+                        </p>
+                        <p class="mb-4">
+                            Sejak 2010, kami menghadirkan cita rasa tradisional Indonesia yang autentik
+                            dengan bahan-bahan pilihan terbaik dan pelayanan istimewa.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mb-5">
+                            <a href="#reservation" class="btn btn-danger btn-lg px-4">
+                                <i class="bi bi-calendar-check me-2"></i> Reservasi Sekarang
+                            </a>
+                            <a href="tel:+6285260896007" class="btn btn-outline-dark btn-lg px-4">
+                                <i class="bi bi-telephone me-2"></i> Telepon Kami
+                            </a>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-star-fill text-warning fs-5 me-2"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Rating 4.9/5</h6>
+                                        <small class="text-muted">Dari 1000+ ulasan</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-clock-fill text-primary fs-5 me-2"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">Buka 11:00-21:00</h6>
+                                        <small class="text-muted">Setiap Hari</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-award-fill text-success fs-5 me-2"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-bold">15+ Penghargaan</h6>
+                                        <small class="text-muted">Bidang Kuliner</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="row g-3 hero-gallery">
+                        <div class="col-6">
+                            <div class="position-relative overflow-hidden rounded-3 shadow-lg hero-image-card">
+                                <img src="img/discover1.jpg" alt="Chef Restoran AA" class="img-fluid w-100 hero-image">
+                                <div class="hero-overlay">
+                                    <h6 class="mb-0 text-center">Chef Professional</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="position-relative overflow-hidden rounded-3 shadow-lg hero-image-card">
+                                <img src="img/discover2.jpg" alt="Makanan Spesial" class="img-fluid w-100 hero-image">
+                                <div class="hero-overlay">
+                                    <h6 class="mb-0 text-center">Menu Spesial</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="position-relative overflow-hidden rounded-3 shadow-lg hero-image-card">
+                                <img src="img/discover3.jpg" alt="Interior Restoran" class="img-fluid w-100 hero-image">
+                                <div class="hero-overlay">
+                                    <h6 class="mb-0 text-center">Interior Nyaman</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="position-relative overflow-hidden rounded-3 shadow-lg hero-image-card">
+                                <img src="img/discover4.jpg" alt="Suasana Makan" class="img-fluid w-100 hero-image">
+                                <div class="hero-overlay">
+                                    <h6 class="mb-0 text-center">Suasana Mewah</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="position-relative">
+                        <img src="img/about.jpg" alt="Tentang Restoran" class="img-fluid rounded-3 shadow about-image">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-danger fs-6 p-2">Sejak 2010</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="ps-lg-5">
+                        <h2 class="display-5 fw-bold mb-4">Tentang Kami</h2>
+                        <p class="lead mb-4">
+                            Sejak 2010, kami menghadirkan cita rasa autentik Indonesia dengan sentuhan
+                            modern dan pelayanan terbaik.
+                        </p>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="card border-0 shadow-sm h-100">
+                                    <div class="card-body text-center p-4">
+                                        <i class="bi bi-star-fill text-warning fs-1 mb-3"></i>
+                                        <h5 class="card-title fw-bold">Rating 4.9/5</h5>
+                                        <p class="card-text text-muted">Dari 1000+ ulasan pelanggan</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border-0 shadow-sm h-100">
+                                    <div class="card-body text-center p-4">
+                                        <i class="bi bi-award-fill text-warning fs-1 mb-3"></i>
+                                        <h5 class="card-title fw-bold">15+ Penghargaan</h5>
+                                        <p class="card-text text-muted">Bidang kuliner terkemuka</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Menu Spesial</h2>
+                <p class="lead text-muted">Pilihan terbaik dengan bahan premium</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 menu-card">
+                        <div class="menu-img-wrapper">
+                            <img src="img/menu1.jpg" class="card-img-top object-fit-cover" alt="Rendang Sapi">
+                            <div class="menu-price-badge">
+                                <strong>Rp 85.000</strong>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Rendang Sapi Premium</h5>
+                            <p class="card-text text-muted flex-grow-1">Daging sapi pilihan dimasak 8 jam dengan rempah
+                                khas Sumatra.</p>
+                            <button class="btn btn-outline-danger w-100 add-to-cart">
+                                <i class="bi bi-cart-plus me-2"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 menu-card">
+                        <div class="menu-img-wrapper">
+                            <img src="img/menu2.jpg" class="card-img-top object-fit-cover" alt="Sate Ayam">
+                            <div class="menu-price-badge">
+                                <strong>Rp 45.000</strong>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Sate Ayam Madura</h5>
+                            <p class="card-text text-muted flex-grow-1">10 tusuk sate ayam dengan bumbu kacang khas dan
+                                lontong.</p>
+                            <button class="btn btn-outline-danger w-100 add-to-cart">
+                                <i class="bi bi-cart-plus me-2"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 menu-card">
+                        <div class="menu-img-wrapper">
+                            <img src="img/menu3.jpg" class="card-img-top object-fit-cover" alt="Nasi Goreng">
+                            <div class="menu-price-badge">
+                                <strong>Rp 55.000</strong>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Nasi Goreng Spesial</h5>
+                            <p class="card-text text-muted flex-grow-1">Nasi goreng dengan udang, ayam, telur, dan
+                                sayuran segar.</p>
+                            <button class="btn btn-outline-danger w-100 add-to-cart">
+                                <i class="bi bi-cart-plus me-2"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 menu-card">
+                        <div class="menu-img-wrapper">
+                            <img src="img/menu4.jpg" class="card-img-top object-fit-cover" alt="Gado-Gado">
+                            <div class="menu-price-badge">
+                                <strong>Rp 35.000</strong>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Gado-Gado Spesial</h5>
+                            <p class="card-text text-muted flex-grow-1">Sayuran segar dengan bumbu kacang khas Jakarta.
+                            </p>
+                            <button class="btn btn-outline-danger w-100 add-to-cart">
+                                <i class="bi bi-cart-plus me-2"></i> Pesan Sekarang
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Galeri</h2>
+                <p class="lead text-muted">Lihat suasana dan aktivitas kami</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="overflow-hidden rounded-3 shadow gallery-item">
+                        <img src="img/gallery1.jpg" alt="Galeri 1" class="img-fluid w-100 gallery-img">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="overflow-hidden rounded-3 shadow gallery-item">
+                        <img src="img/gallery2.jpg" alt="Galeri 2" class="img-fluid w-100 gallery-img">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="overflow-hidden rounded-3 shadow gallery-item">
+                        <img src="img/gallery3.jpg" alt="Galeri 3" class="img-fluid w-100 gallery-img">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="overflow-hidden rounded-3 shadow gallery-item">
+                        <img src="img/gallery4.jpg" alt="Galeri 4" class="img-fluid w-100 gallery-img">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="overflow-hidden rounded-3 shadow gallery-item">
+                        <img src="img/gallery5.jpg" alt="Galeri 5" class="img-fluid w-100 gallery-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="pe-lg-4">
+                        <h2 class="display-5 fw-bold mb-4">Reservasi</h2>
+                        <p class="lead mb-4">Pesan meja Anda sekarang untuk pengalaman makan terbaik.</p>
+                        <div class="mb-4">
+                            <img src="img/reservation.jpg" alt="Reservasi" class="img-fluid rounded-3 shadow w-100">
+                        </div>
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold mb-3">Informasi Reservasi</h5>
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-clock text-warning fs-4 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1 fw-bold">Jam Reservasi</h6>
+                                        <p class="mb-0">10:00 - 22:00 WIB (Setiap Hari)</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-telephone text-warning fs-4 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-1 fw-bold">Kontak Reservasi</h6>
+                                        <p class="mb-0">+62 852 6089 6007 (Whatsapp/Telegram)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-4 p-lg-5">
+                            <h4 class="card-title fw-bold mb-4">Form Reservasi</h4>
+                            <form id="bookingForm" class="needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="bookingName"
+                                                placeholder="Nama Lengkap" required>
+                                            <label for="bookingName">Nama Lengkap</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="tel" class="form-control" id="bookingPhone"
+                                                placeholder="Nomor Telepon" required>
+                                            <label for="bookingPhone">Nomor Telepon</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="date" class="form-control" id="bookingDate" required>
+                                            <label for="bookingDate">Tanggal Reservasi</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <select class="form-select" id="bookingPeople" required>
+                                                <option value="">Pilih...</option>
+                                                <option value="1-2">1-2 Orang</option>
+                                                <option value="3-4">3-4 Orang</option>
+                                                <option value="5-6">5-6 Orang</option>
+                                                <option value="7+">7+ Orang</option>
+                                            </select>
+                                            <label for="bookingPeople">Jumlah Orang</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-floating">
+                                            <textarea class="form-control h-120" placeholder="Catatan Tambahan"
+                                                id="bookingNotes"></textarea>
+                                            <label for="bookingNotes">Catatan Tambahan</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-danger btn-lg w-100 py-3">
+                                            <i class="bi bi-send me-2"></i>Kirim Reservasi
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Testimoni</h2>
+                <p class="lead text-muted">Apa kata mereka tentang kami</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/review1.jpg" class="rounded-circle me-3 object-fit-cover" width="60"
+                                    height="60" alt="Maria">
+                                <div>
+                                    <h6 class="fw-bold mb-1">Maria Sari</h6>
+                                    <small class="text-muted">Pengunjung Reguler</small>
+                                </div>
+                            </div>
+                            <p class="card-text">"Rendang terbaik yang pernah saya coba! Rasanya autentik dan pelayanan
+                                luar biasa."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/review2.jpg" class="rounded-circle me-3 object-fit-cover" width="60"
+                                    height="60" alt="Budi">
+                                <div>
+                                    <h6 class="fw-bold mb-1">Budi Santoso</h6>
+                                    <small class="text-muted">Food Blogger</small>
+                                </div>
+                            </div>
+                            <p class="card-text">"Tempat yang sempurna untuk makan keluarga. Makanan enak dan suasana
+                                nyaman."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-half"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/review3.jpg" class="rounded-circle me-3 object-fit-cover" width="60"
+                                    height="60" alt="Dewa">
+                                <div>
+                                    <h6 class="fw-bold mb-1">Dewa Satria</h6>
+                                    <small class="text-muted">Pengunjung Baru</small>
+                                </div>
+                            </div>
+                            <p class="card-text">"Baru makan di sini, sangat enak dan pelayanan ramah!"</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-5 mb-lg-0">
+                    <h2 class="display-5 fw-bold mb-4">Hubungi Kami</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <i class="bi bi-geo-alt text-danger fs-1 mb-3"></i>
+                                    <h5 class="card-title fw-bold">Alamat</h5>
+                                    <p class="card-text">Jl. Kehebatan No.15<br>Lhokseumawe 24355</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <i class="bi bi-telephone text-danger fs-1 mb-3"></i>
+                                    <h5 class="card-title fw-bold">Telepon</h5>
+                                    <p class="card-text">+62 852 6089 6007<br>+62 812 1234 5678</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-6">
+                            <div class="overflow-hidden rounded-3 shadow contact-item">
+                                <img src="img/contact1.jpg" alt="Lokasi" class="img-fluid w-100 contact-img">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="overflow-hidden rounded-3 shadow contact-item">
+                                <img src="img/contact2.jpg" alt="Tim" class="img-fluid w-100 contact-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-lg h-100">
+                        <div class="card-body p-4 p-lg-5">
+                            <h4 class="card-title fw-bold mb-4">Kirim Pesan</h4>
+                            <form id="contactForm" class="needs-validation" novalidate>
+                                <div class="mb-3">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="contactName" placeholder="Nama Anda"
+                                            required>
+                                        <label for="contactName">Nama Anda</label>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="contactEmail"
+                                            placeholder="Email Anda" required>
+                                        <label for="contactEmail">Email Anda</label>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-floating">
+                                        <textarea class="form-control h-150" id="contactMessage"
+                                            placeholder="Pesan Anda" required></textarea>
+                                        <label for="contactMessage">Pesan Anda</label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-danger btn-lg w-100 py-3">
+                                    <i class="bi bi-send me-2"></i>Kirim Pesan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-danger rounded-circle p-2 me-3">
+                            <i class="bi bi-egg-fried text-warning fs-4"></i>
+                        </div>
+                        <div>
+                            <h4 class="fw-bold mb-0">AA RESTAURANT</h4>
+                            <small class="text-warning">Kuliner Indonesia</small>
+                        </div>
+                    </div>
+                    <p class="text-white-50 mb-4">
+                        Menghadirkan kelezatan autentik Indonesia sejak 2010 dengan pelayanan terbaik.
+                    </p>
+                    <div class="d-flex gap-3 social-links">
+                        <a href="#" class="text-white text-decoration-none fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white text-decoration-none fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white text-decoration-none fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white text-decoration-none fs-5"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Menu</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white-50 text-decoration-none">Beranda</a></li>
+                        <li class="mb-2"><a href="#menu" class="text-white-50 text-decoration-none">Menu</a></li>
+                        <li class="mb-2"><a href="#gallery" class="text-white-50 text-decoration-none">Galeri</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Jam Buka</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span class="text-white-50">Senin - Jumat</span>
+                                <span class="text-warning">11:00 - 19:00</span>
+                            </div>
+                        </li>
+                        <li class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span class="text-white-50">Sabtu - Minggu</span>
+                                <span class="text-warning">13:00 - 21:00</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Kontak</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-geo-alt text-warning me-2"></i>
+                                <span class="text-white-50">Jl. Kehebatan No.15, Lhokseumawe</span>
+                            </div>
+                        </li>
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-telephone text-warning me-2"></i>
+                                <span class="text-white-50">+62 852 6089 6007</span>
+                            </div>
+                        </li>
+                        <li class="mb-3">
+                            <div class="d-flex">
+                                <i class="bi bi-envelope text-warning me-2"></i>
+                                <span class="text-white-50">info@aarestaurant.com</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="text-center">
+                <p class="mb-0 text-white-50">&copy; <span id="current-year">2026</span> <span class="text-warning">AA
+                        Restaurant</span>. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
